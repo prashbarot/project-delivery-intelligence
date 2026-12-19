@@ -1,0 +1,716 @@
+{
+  "edition": "PUBLIC_SYNTHETIC",
+  "planning_basis": "Illustrative 40-hour week. Commitments include existing initiative work and routine operations. Headroom is not confirmed availability.",
+  "projects": [
+    {
+      "id": "PRJ01",
+      "name": "Partner launch readiness",
+      "category": "Growth",
+      "outcome": "Help new partners become ready to trade with consistent checks and fewer handoffs.",
+      "question": "Can we cover the remaining launch work without overcommitting the integration team?",
+      "priority": 1,
+      "accent": "#d78355"
+    },
+    {
+      "id": "PRJ02",
+      "name": "Billing integrity",
+      "category": "Efficiency",
+      "outcome": "Make recurring-order exceptions easier to detect, explain and resolve.",
+      "question": "Which controls need specialist expertise, and which work can move?",
+      "priority": 2,
+      "accent": "#7ca999"
+    },
+    {
+      "id": "PRJ03",
+      "name": "Access assurance",
+      "category": "Control",
+      "outcome": "Keep access reviews and role changes aligned with operating responsibilities.",
+      "question": "Can access improvements proceed without diverting critical delivery capacity?",
+      "priority": 3,
+      "accent": "#8c99bf"
+    },
+    {
+      "id": "PRJ04",
+      "name": "Customer retention",
+      "category": "Experience",
+      "outcome": "Make retention reporting understandable and operationally useful.",
+      "question": "Do we have the reporting skills and time to turn signals into useful evidence?",
+      "priority": 4,
+      "accent": "#b2a57a"
+    }
+  ],
+  "people": [
+    {
+      "id": "P01",
+      "name": "Avery Stone",
+      "role": "Programme delivery",
+      "recorded_skills": [
+        "project coordination",
+        "risk analysis",
+        "stakeholder alignment"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 20
+        },
+        {
+          "initiative": "Partner launch",
+          "hours": 12
+        },
+        {
+          "initiative": "Access assurance",
+          "hours": 4
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    },
+    {
+      "id": "P02",
+      "name": "Rowan Chen",
+      "role": "Data engineering",
+      "recorded_skills": [
+        "SQL",
+        "data validation",
+        "data quality",
+        "data modelling"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 20
+        },
+        {
+          "initiative": "Billing integrity",
+          "hours": 12
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    },
+    {
+      "id": "P03",
+      "name": "Jordan Ellis",
+      "role": "Quality engineering",
+      "recorded_skills": [
+        "test design",
+        "quality assurance",
+        "API testing"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 16
+        },
+        {
+          "initiative": "Access assurance",
+          "hours": 12
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    },
+    {
+      "id": "P04",
+      "name": "Casey Bennett",
+      "role": "Integration engineering",
+      "recorded_skills": [
+        "API integration",
+        "software development",
+        "failure recovery"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 16
+        },
+        {
+          "initiative": "Billing integrity",
+          "hours": 24
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    },
+    {
+      "id": "P05",
+      "name": "Taylor Brooks",
+      "role": "Business intelligence",
+      "recorded_skills": [
+        "SQL",
+        "reporting",
+        "metric design",
+        "data visualisation"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 20
+        },
+        {
+          "initiative": "Customer retention",
+          "hours": 10
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    },
+    {
+      "id": "P06",
+      "name": "Morgan Reed",
+      "role": "Identity operations",
+      "recorded_skills": [
+        "identity management",
+        "access review",
+        "workflow design"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 18
+        },
+        {
+          "initiative": "Access assurance",
+          "hours": 16
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    },
+    {
+      "id": "P07",
+      "name": "Cameron Hale",
+      "role": "Service operations",
+      "recorded_skills": [
+        "service handover",
+        "incident management",
+        "documentation"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 18
+        },
+        {
+          "initiative": "Partner launch",
+          "hours": 8
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    },
+    {
+      "id": "P08",
+      "name": "Alex Rivera",
+      "role": "Partner operations",
+      "recorded_skills": [
+        "partner operations",
+        "stakeholder alignment",
+        "process design"
+      ],
+      "weekly_capacity": 40,
+      "commitments": [
+        {
+          "initiative": "Routine operations",
+          "hours": 22
+        },
+        {
+          "initiative": "Partner launch",
+          "hours": 8
+        }
+      ],
+      "skills_source": "Synthetic talent profile fixture",
+      "workload_source": "Synthetic weekly planning fixture"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "W101",
+      "project_id": "PRJ01",
+      "title": "Agree launch scope",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "project coordination",
+        "stakeholder alignment"
+      ],
+      "assignee_id": "P01",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W102",
+      "project_id": "PRJ01",
+      "title": "Map partner data fields",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "data modelling",
+        "data validation"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W103",
+      "project_id": "PRJ01",
+      "title": "Specify data quality checks",
+      "description": "Define completeness and consistency checks for partner data before launch. Describe the rule, expected result and evidence for each check.",
+      "required_skills": [
+        "data quality",
+        "data validation"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W104",
+      "project_id": "PRJ01",
+      "title": "Design onboarding test cases",
+      "description": "Design positive, invalid-record and duplicate-submission test cases for the partner onboarding flow. Agree expected outcomes and retain reproducible test evidence. This task covers test design, not implementation of integration recovery logic.",
+      "required_skills": [
+        "test design",
+        "quality assurance"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W105",
+      "project_id": "PRJ01",
+      "title": "Build integration retry handling",
+      "description": "Implement retry and recovery behaviour for partner integrations, including duplicate handling and observable failure paths.",
+      "required_skills": [
+        "API integration",
+        "failure recovery"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W106",
+      "project_id": "PRJ01",
+      "title": "Prepare launch reporting",
+      "description": "Define and produce a small set of launch-readiness metrics and an explainable status report.",
+      "required_skills": [
+        "reporting",
+        "metric design"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W107",
+      "project_id": "PRJ01",
+      "title": "Coordinate operational acceptance",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "partner operations",
+        "process design"
+      ],
+      "assignee_id": "P08",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W108",
+      "project_id": "PRJ01",
+      "title": "Prepare service handover",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "service handover",
+        "documentation"
+      ],
+      "assignee_id": "P07",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W201",
+      "project_id": "PRJ02",
+      "title": "Agree exception priorities",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "project coordination",
+        "risk analysis"
+      ],
+      "assignee_id": "P01",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W202",
+      "project_id": "PRJ02",
+      "title": "Reconcile billing datasets",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "SQL",
+        "data validation"
+      ],
+      "assignee_id": "P02",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W203",
+      "project_id": "PRJ02",
+      "title": "Define exception thresholds",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "data quality",
+        "metric design"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W204",
+      "project_id": "PRJ02",
+      "title": "Build exception routing",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "API integration",
+        "software development"
+      ],
+      "assignee_id": "P04",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W205",
+      "project_id": "PRJ02",
+      "title": "Design reconciliation tests",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "test design",
+        "quality assurance"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W206",
+      "project_id": "PRJ02",
+      "title": "Publish control reporting",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "reporting",
+        "SQL"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W207",
+      "project_id": "PRJ02",
+      "title": "Document resolution procedures",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "documentation",
+        "incident management"
+      ],
+      "assignee_id": "P07",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W208",
+      "project_id": "PRJ02",
+      "title": "Review release risks",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "risk analysis",
+        "stakeholder alignment"
+      ],
+      "assignee_id": "P01",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W301",
+      "project_id": "PRJ03",
+      "title": "Map access responsibilities",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "identity management",
+        "process design"
+      ],
+      "assignee_id": "P06",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W302",
+      "project_id": "PRJ03",
+      "title": "Review privileged access",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "access review",
+        "identity management"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W303",
+      "project_id": "PRJ03",
+      "title": "Design role-change workflow",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "workflow design",
+        "identity management"
+      ],
+      "assignee_id": "P06",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W304",
+      "project_id": "PRJ03",
+      "title": "Test access-change scenarios",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "test design",
+        "API testing"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W305",
+      "project_id": "PRJ03",
+      "title": "Connect approval events",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "API integration",
+        "software development"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W306",
+      "project_id": "PRJ03",
+      "title": "Define review reporting",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "reporting",
+        "metric design"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W307",
+      "project_id": "PRJ03",
+      "title": "Document support escalation",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "documentation",
+        "incident management"
+      ],
+      "assignee_id": "P07",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W308",
+      "project_id": "PRJ03",
+      "title": "Coordinate acceptance review",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "project coordination",
+        "stakeholder alignment"
+      ],
+      "assignee_id": "P01",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W401",
+      "project_id": "PRJ04",
+      "title": "Agree retention questions",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "stakeholder alignment",
+        "metric design"
+      ],
+      "assignee_id": "P05",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W402",
+      "project_id": "PRJ04",
+      "title": "Validate event completeness",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "data validation",
+        "data quality"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W403",
+      "project_id": "PRJ04",
+      "title": "Define retention metrics",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "metric design",
+        "SQL"
+      ],
+      "assignee_id": "P05",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W404",
+      "project_id": "PRJ04",
+      "title": "Prepare decision dashboard",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "reporting",
+        "data visualisation"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W405",
+      "project_id": "PRJ04",
+      "title": "Test metric calculations",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "test design",
+        "SQL"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 6,
+      "status": "Planned",
+      "priority": "High"
+    },
+    {
+      "id": "W406",
+      "project_id": "PRJ04",
+      "title": "Connect feedback events",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "API integration",
+        "software development"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 8,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W407",
+      "project_id": "PRJ04",
+      "title": "Document reporting limits",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "documentation",
+        "reporting"
+      ],
+      "assignee_id": null,
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    },
+    {
+      "id": "W408",
+      "project_id": "PRJ04",
+      "title": "Prepare operating handover",
+      "description": "Produce the named deliverable, agree its review criteria and document the outcome. The listed core skills define the scope of this synthetic task.",
+      "required_skills": [
+        "service handover",
+        "documentation"
+      ],
+      "assignee_id": "P07",
+      "reporter_id": "P01",
+      "weekly_hours_requested": 4,
+      "status": "Planned",
+      "priority": "Normal"
+    }
+  ]
+}
