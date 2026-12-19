@@ -83,5 +83,3 @@ python -m unittest discover -s tests -v
 ```
 
 The checks include a Streamlit interaction test. They exercise the synthetic example; they are not evidence of enterprise model accuracy, operational readiness or production performance.
-
-Built by **[Prash Barot](https://github.com/prashbarot)**. Independent demonstration; Oracle product names describe the implementation context and do not imply endorsement.
